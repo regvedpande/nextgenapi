@@ -1,5 +1,25 @@
+# Store API | Service Architecture
 
-# nextgenapi
+**C# · ASP.NET Core Web API**
+
+REST API project exploring store and user operations, authentication, request logging and service interfaces.
+
+## Start here
+
+Review the HTTP request collection, controller and service boundaries, and configure credentials locally.
+
+| Code & documentation | Where to start |
+| --- | --- |
+| Core entry point | [Controllers](StoreApi/Controllers) |
+| Implementation reference | [Services](StoreApi/Services) |
+| Implementation reference | [RequestLoggingMiddleware.cs](StoreApi/Middleware/RequestLoggingMiddleware.cs) |
+| Additional reference | [StoreApi.http](StoreApi/StoreApi.http) |
+
+> Portfolio project. The notes below describe the intended implementation and setup; deployment, performance and security claims require independent validation.
+
+---
+
+## Detailed project notes
 
 A robust, high-performance .NET API featuring advanced authentication and secure services.
 
