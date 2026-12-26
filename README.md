@@ -1,8 +1,21 @@
+![Store API — SERVICE ARCHITECTURE](docs/portfolio/cover.svg)
+
 # Store API | Service Architecture
 
-**C# · ASP.NET Core Web API**
+`C#` &nbsp; `ASP.NET Core Web API`
 
 REST API project exploring store and user operations, authentication, request logging and service interfaces.
+
+[Start here](#start-here) · [Table of Contents](#table-of-contents) · [Overview](#overview) · [Portfolio](https://github.com/regvedpande)
+
+---
+
+## At a glance
+
+| Backend showcase | What to explore |
+| :--- | :--- |
+| **Store and user APIs** | Service contracts |
+| **Request logging** | See the implementation and project-specific notes below. |
 
 ## Start here
 
@@ -10,16 +23,16 @@ Review the HTTP request collection, controller and service boundaries, and confi
 
 | Code & documentation | Where to start |
 | --- | --- |
-| Core entry point | [Controllers](StoreApi/Controllers) |
-| Implementation reference | [Services](StoreApi/Services) |
-| Implementation reference | [RequestLoggingMiddleware.cs](StoreApi/Middleware/RequestLoggingMiddleware.cs) |
-| Additional reference | [StoreApi.http](StoreApi/StoreApi.http) |
+| Start with | [Controllers](StoreApi/Controllers) |
+| Implementation | [Services](StoreApi/Services) |
+| Implementation | [RequestLoggingMiddleware.cs](StoreApi/Middleware/RequestLoggingMiddleware.cs) |
+| Reference | [StoreApi.http](StoreApi/StoreApi.http) |
 
 > Portfolio project. The notes below describe the intended implementation and setup; deployment, performance and security claims require independent validation.
 
 ---
 
-## Detailed project notes
+## Implementation guide
 
 A robust, high-performance .NET API featuring advanced authentication and secure services.
 
@@ -146,4 +159,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Contact
 
-For inquiries, reach out to [regregd@outlook.com](mailto:your-regregd@outlook.com).
+
+---
+
+<sub>Regved Pande · [Engineering portfolio](https://github.com/regvedpande)</sub>
